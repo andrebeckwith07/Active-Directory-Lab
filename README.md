@@ -2,7 +2,7 @@
 
 # Active Directory Lab
 
-A team project where we built a Windows Server 2022 domain controller from scratch (CYSE.local) and practiced managing users, groups, and password resets in Active Directory.
+A project where I built a Windows Server 2022 domain controller from scratch (CYSE.local) and practiced managing users, groups, and password resets in Active Directory;
 
 ## Assignment design
 The project was built around a contractor-management scenario: create accounts, organize them in organizational units, protect and delegate control of an admin account, and manage password resets.
